@@ -1,0 +1,234 @@
+[
+    {
+        "label": "sqlite3,",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sqlite3.",
+        "description": "sqlite3.",
+        "detail": "sqlite3.",
+        "documentation": {}
+    },
+    {
+        "label": "ProductModel",
+        "importPath": "models.product_model",
+        "description": "models.product_model",
+        "isExtraImport": true,
+        "detail": "models.product_model",
+        "documentation": {}
+    },
+    {
+        "label": "UniversalDBConnector",
+        "importPath": "config.db_connector",
+        "description": "config.db_connector",
+        "isExtraImport": true,
+        "detail": "config.db_connector",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QApplication",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "ProductManager",
+        "importPath": "controllers.product_manager",
+        "description": "controllers.product_manager",
+        "isExtraImport": true,
+        "detail": "controllers.product_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ProductManager",
+        "importPath": "controllers.product_manager",
+        "description": "controllers.product_manager",
+        "isExtraImport": true,
+        "detail": "controllers.product_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ProductsDialog",
+        "importPath": "views.products_dialog",
+        "description": "views.products_dialog",
+        "isExtraImport": true,
+        "detail": "views.products_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ProductsDialog",
+        "importPath": "views.products_dialog",
+        "description": "views.products_dialog",
+        "isExtraImport": true,
+        "detail": "views.products_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "UniversalDBConnector",
+        "kind": 6,
+        "importPath": "warehouse_mvc_project.config.db_connector",
+        "description": "warehouse_mvc_project.config.db_connector",
+        "peekOfCode": "class UniversalDBConnector:\n    def __init__(self):\n        with open(CONFIG_PATH, \"r\", encoding=\"utf-8\") as f:\n            config = json.load(f)\n        self.conn = sqlite3.connect(config[\"path\"])\n        self.cursor = self.conn.cursor()\n    def execute(self, query, params=None):\n        self.cursor.execute(query, params or ())\n        self.conn.commit()\n    def fetchall(self):",
+        "detail": "warehouse_mvc_project.config.db_connector",
+        "documentation": {}
+    },
+    {
+        "label": "CONFIG_PATH",
+        "kind": 5,
+        "importPath": "warehouse_mvc_project.config.db_connector",
+        "description": "warehouse_mvc_project.config.db_connector",
+        "peekOfCode": "CONFIG_PATH = os.path.join(\"data\", \"db_config.json\")\nclass UniversalDBConnector:\n    def __init__(self):\n        with open(CONFIG_PATH, \"r\", encoding=\"utf-8\") as f:\n            config = json.load(f)\n        self.conn = sqlite3.connect(config[\"path\"])\n        self.cursor = self.conn.cursor()\n    def execute(self, query, params=None):\n        self.cursor.execute(query, params or ())\n        self.conn.commit()",
+        "detail": "warehouse_mvc_project.config.db_connector",
+        "documentation": {}
+    },
+    {
+        "label": "ProductManager",
+        "kind": 6,
+        "importPath": "warehouse_mvc_project.controllers.product_manager",
+        "description": "warehouse_mvc_project.controllers.product_manager",
+        "peekOfCode": "class ProductManager:\n    def __init__(self):\n        self.model = ProductModel()\n    def get_all_products(self):\n        return self.model.fetch_all()",
+        "detail": "warehouse_mvc_project.controllers.product_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ProductModel",
+        "kind": 6,
+        "importPath": "warehouse_mvc_project.models.product_model",
+        "description": "warehouse_mvc_project.models.product_model",
+        "peekOfCode": "class ProductModel:\n    def __init__(self):\n        self.db = UniversalDBConnector()\n    def fetch_all(self):\n        self.db.execute(\"SELECT * FROM products\")\n        return self.db.fetchall()",
+        "detail": "warehouse_mvc_project.models.product_model",
+        "documentation": {}
+    },
+    {
+        "label": "ProductsDialog",
+        "kind": 6,
+        "importPath": "warehouse_mvc_project.views.products_dialog",
+        "description": "warehouse_mvc_project.views.products_dialog",
+        "peekOfCode": "class ProductsDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"📦 لیست کالاها\")\n        self.controller = ProductManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        self.table = QTableWidget()\n        self.table.setColumnCount(5)",
+        "detail": "warehouse_mvc_project.views.products_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "UniversalDBConnector",
+        "kind": 6,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "class UniversalDBConnector:\n    def __init__(self):\n        with open(CONFIG_PATH, \"r\", encoding=\"utf-8\") as f:\n            config = json.load(f)\n        self.conn = sqlite3.connect(config[\"path\"])\n        self.cursor = self.conn.cursor()\n    def execute(self, query, params=None):\n        self.cursor.execute(query, params or ())\n        self.conn.commit()\n    def fetchall(self):",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "ProductModel",
+        "kind": 6,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "class ProductModel:\n    def __init__(self):\n        self.db = UniversalDBConnector()\n    def fetch_all(self):\n        self.db.execute(\"SELECT * FROM products\")\n        return self.db.fetchall()\n\"\"\",\n    \"controllers/product_manager.py\": \"\"\"from models.product_model import ProductModel\nclass ProductManager:\n    def __init__(self):",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "ProductManager",
+        "kind": 6,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "class ProductManager:\n    def __init__(self):\n        self.model = ProductModel()\n    def get_all_products(self):\n        return self.model.fetch_all()\n\"\"\",\n    \"views/products_dialog.py\": \"\"\"from PyQt5.QtWidgets import QWidget, QVBoxLayout, QTableWidget, QTableWidgetItem\nfrom controllers.product_manager import ProductManager\nclass ProductsDialog(QWidget):\n    def __init__(self):",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "ProductsDialog",
+        "kind": 6,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "class ProductsDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"📦 لیست کالاها\")\n        self.controller = ProductManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        self.table = QTableWidget()\n        self.table.setColumnCount(5)",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "BASE_DIR = \"warehouse_mvc_project\"\nfolders = [\n    \"data\",\n    \"config\",\n    \"models\",\n    \"controllers\",\n    \"views\",\n    \"tools\"\n]\nfiles = {",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "folders",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "folders = [\n    \"data\",\n    \"config\",\n    \"models\",\n    \"controllers\",\n    \"views\",\n    \"tools\"\n]\nfiles = {\n    \"main.py\": \"\"\"from PyQt5.QtWidgets import QApplication",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "files",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "files = {\n    \"main.py\": \"\"\"from PyQt5.QtWidgets import QApplication\nfrom views.products_dialog import ProductsDialog\nimport sys\nif __name__ == \"__main__\":\n    app = QApplication(sys.argv)\n    window = ProductsDialog()\n    window.show()\n    sys.exit(app.exec_())\n\"\"\",",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "CONFIG_PATH",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "CONFIG_PATH = os.path.join(\"data\", \"db_config.json\")\nclass UniversalDBConnector:\n    def __init__(self):\n        with open(CONFIG_PATH, \"r\", encoding=\"utf-8\") as f:\n            config = json.load(f)\n        self.conn = sqlite3.connect(config[\"path\"])\n        self.cursor = self.conn.cursor()\n    def execute(self, query, params=None):\n        self.cursor.execute(query, params or ())\n        self.conn.commit()",
+        "detail": "main",
+        "documentation": {}
+    }
+]

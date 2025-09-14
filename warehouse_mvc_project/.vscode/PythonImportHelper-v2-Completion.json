@@ -1,0 +1,3312 @@
+[
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "sqlite3",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sqlite3",
+        "description": "sqlite3",
+        "detail": "sqlite3",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "REMEMBER_FILE",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "SCHEMA_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "importPath": "config.config",
+        "description": "config.config",
+        "isExtraImport": true,
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "QFont",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QStandardItemModel",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QStandardItem",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QFont",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QPainter",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QFont",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QColor",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QColor",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QColor",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QColor",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QFont",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QFont",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QFont",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QFont",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QTextDocument",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QPixmap",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "QFont",
+        "importPath": "PyQt5.QtGui",
+        "description": "PyQt5.QtGui",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "QDate",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "pyqtSignal",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "QDate",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "QDate",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "QTimer",
+        "importPath": "PyQt5.QtCore",
+        "description": "PyQt5.QtCore",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "CategoryModel",
+        "importPath": "models.category_model",
+        "description": "models.category_model",
+        "isExtraImport": true,
+        "detail": "models.category_model",
+        "documentation": {}
+    },
+    {
+        "label": "jdatetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "jdatetime",
+        "description": "jdatetime",
+        "detail": "jdatetime",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionsModel",
+        "importPath": "models.transactions_model",
+        "description": "models.transactions_model",
+        "isExtraImport": true,
+        "detail": "models.transactions_model",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Union",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Union",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "ProductModel",
+        "importPath": "models.product_model",
+        "description": "models.product_model",
+        "isExtraImport": true,
+        "detail": "models.product_model",
+        "documentation": {}
+    },
+    {
+        "label": "ProductModel",
+        "importPath": "models.product_model",
+        "description": "models.product_model",
+        "isExtraImport": true,
+        "detail": "models.product_model",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionModel",
+        "importPath": "models.transaction_model",
+        "description": "models.transaction_model",
+        "isExtraImport": true,
+        "detail": "models.transaction_model",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionModel",
+        "importPath": "models.transaction_model",
+        "description": "models.transaction_model",
+        "isExtraImport": true,
+        "detail": "models.transaction_model",
+        "documentation": {}
+    },
+    {
+        "label": "UserModel",
+        "importPath": "models.user_model",
+        "description": "models.user_model",
+        "isExtraImport": true,
+        "detail": "models.user_model",
+        "documentation": {}
+    },
+    {
+        "label": "UserModel",
+        "importPath": "models.user_model",
+        "description": "models.user_model",
+        "isExtraImport": true,
+        "detail": "models.user_model",
+        "documentation": {}
+    },
+    {
+        "label": "UnitModel",
+        "importPath": "models.unit_model",
+        "description": "models.unit_model",
+        "isExtraImport": true,
+        "detail": "models.unit_model",
+        "documentation": {}
+    },
+    {
+        "label": "UniversalDBConnector",
+        "importPath": "config.db_connector",
+        "description": "config.db_connector",
+        "isExtraImport": true,
+        "detail": "config.db_connector",
+        "documentation": {}
+    },
+    {
+        "label": "UniversalDBConnector",
+        "importPath": "config.db_connector",
+        "description": "config.db_connector",
+        "isExtraImport": true,
+        "detail": "config.db_connector",
+        "documentation": {}
+    },
+    {
+        "label": "UniversalDBConnector",
+        "importPath": "config.db_connector",
+        "description": "config.db_connector",
+        "isExtraImport": true,
+        "detail": "config.db_connector",
+        "documentation": {}
+    },
+    {
+        "label": "UniversalDBConnector",
+        "importPath": "config.db_connector",
+        "description": "config.db_connector",
+        "isExtraImport": true,
+        "detail": "config.db_connector",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QGridLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableView",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHeaderView",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDateEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QComboBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QFormLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QComboBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDateEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QGridLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QGroupBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMenuBar",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QAction",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QApplication",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QFrame",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTabWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QListWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QFileDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QComboBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QFileDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QCheckBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QFormLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QComboBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QCheckBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QSpinBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QComboBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QComboBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QSpinBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QCalendarWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QComboBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QSplashScreen",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QComboBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QApplication",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDialog",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QApplication",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLineEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTextEdit",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QListWidget",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QApplication",
+        "importPath": "PyQt5.QtWidgets",
+        "description": "PyQt5.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "FigureCanvasQTAgg",
+        "importPath": "matplotlib.backends.backend_qtagg",
+        "description": "matplotlib.backends.backend_qtagg",
+        "isExtraImport": true,
+        "detail": "matplotlib.backends.backend_qtagg",
+        "documentation": {}
+    },
+    {
+        "label": "FigureCanvasQTAgg",
+        "importPath": "matplotlib.backends.backend_qtagg",
+        "description": "matplotlib.backends.backend_qtagg",
+        "isExtraImport": true,
+        "detail": "matplotlib.backends.backend_qtagg",
+        "documentation": {}
+    },
+    {
+        "label": "FigureCanvasQTAgg",
+        "importPath": "matplotlib.backends.backend_qtagg",
+        "description": "matplotlib.backends.backend_qtagg",
+        "isExtraImport": true,
+        "detail": "matplotlib.backends.backend_qtagg",
+        "documentation": {}
+    },
+    {
+        "label": "FigureCanvasQTAgg",
+        "importPath": "matplotlib.backends.backend_qtagg",
+        "description": "matplotlib.backends.backend_qtagg",
+        "isExtraImport": true,
+        "detail": "matplotlib.backends.backend_qtagg",
+        "documentation": {}
+    },
+    {
+        "label": "FigureCanvasQTAgg",
+        "importPath": "matplotlib.backends.backend_qtagg",
+        "description": "matplotlib.backends.backend_qtagg",
+        "isExtraImport": true,
+        "detail": "matplotlib.backends.backend_qtagg",
+        "documentation": {}
+    },
+    {
+        "label": "Figure",
+        "importPath": "matplotlib.figure",
+        "description": "matplotlib.figure",
+        "isExtraImport": true,
+        "detail": "matplotlib.figure",
+        "documentation": {}
+    },
+    {
+        "label": "Figure",
+        "importPath": "matplotlib.figure",
+        "description": "matplotlib.figure",
+        "isExtraImport": true,
+        "detail": "matplotlib.figure",
+        "documentation": {}
+    },
+    {
+        "label": "Figure",
+        "importPath": "matplotlib.figure",
+        "description": "matplotlib.figure",
+        "isExtraImport": true,
+        "detail": "matplotlib.figure",
+        "documentation": {}
+    },
+    {
+        "label": "Figure",
+        "importPath": "matplotlib.figure",
+        "description": "matplotlib.figure",
+        "isExtraImport": true,
+        "detail": "matplotlib.figure",
+        "documentation": {}
+    },
+    {
+        "label": "Figure",
+        "importPath": "matplotlib.figure",
+        "description": "matplotlib.figure",
+        "isExtraImport": true,
+        "detail": "matplotlib.figure",
+        "documentation": {}
+    },
+    {
+        "label": "ReportManager",
+        "importPath": "controllers.report_manager",
+        "description": "controllers.report_manager",
+        "isExtraImport": true,
+        "detail": "controllers.report_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ReportManager",
+        "importPath": "controllers.report_manager",
+        "description": "controllers.report_manager",
+        "isExtraImport": true,
+        "detail": "controllers.report_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ReportManager",
+        "importPath": "controllers.report_manager",
+        "description": "controllers.report_manager",
+        "isExtraImport": true,
+        "detail": "controllers.report_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ReportManager",
+        "importPath": "controllers.report_manager",
+        "description": "controllers.report_manager",
+        "isExtraImport": true,
+        "detail": "controllers.report_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ReportManager",
+        "importPath": "controllers.report_manager",
+        "description": "controllers.report_manager",
+        "isExtraImport": true,
+        "detail": "controllers.report_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ReportManager",
+        "importPath": "controllers.report_manager",
+        "description": "controllers.report_manager",
+        "isExtraImport": true,
+        "detail": "controllers.report_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ReportManager",
+        "importPath": "controllers.report_manager",
+        "description": "controllers.report_manager",
+        "isExtraImport": true,
+        "detail": "controllers.report_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ReportManager",
+        "importPath": "controllers.report_manager",
+        "description": "controllers.report_manager",
+        "isExtraImport": true,
+        "detail": "controllers.report_manager",
+        "documentation": {}
+    },
+    {
+        "label": "defaultdict",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "defaultdict",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionManager",
+        "importPath": "controllers.transaction_manager",
+        "description": "controllers.transaction_manager",
+        "isExtraImport": true,
+        "detail": "controllers.transaction_manager",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionManager",
+        "importPath": "controllers.transaction_manager",
+        "description": "controllers.transaction_manager",
+        "isExtraImport": true,
+        "detail": "controllers.transaction_manager",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionManager",
+        "importPath": "controllers.transaction_manager",
+        "description": "controllers.transaction_manager",
+        "isExtraImport": true,
+        "detail": "controllers.transaction_manager",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionManager",
+        "importPath": "controllers.transaction_manager",
+        "description": "controllers.transaction_manager",
+        "isExtraImport": true,
+        "detail": "controllers.transaction_manager",
+        "documentation": {}
+    },
+    {
+        "label": "QChart",
+        "importPath": "PyQt5.QtChart",
+        "description": "PyQt5.QtChart",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtChart",
+        "documentation": {}
+    },
+    {
+        "label": "QChartView",
+        "importPath": "PyQt5.QtChart",
+        "description": "PyQt5.QtChart",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtChart",
+        "documentation": {}
+    },
+    {
+        "label": "QBarSet",
+        "importPath": "PyQt5.QtChart",
+        "description": "PyQt5.QtChart",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtChart",
+        "documentation": {}
+    },
+    {
+        "label": "QBarSeries",
+        "importPath": "PyQt5.QtChart",
+        "description": "PyQt5.QtChart",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtChart",
+        "documentation": {}
+    },
+    {
+        "label": "QBarCategoryAxis",
+        "importPath": "PyQt5.QtChart",
+        "description": "PyQt5.QtChart",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtChart",
+        "documentation": {}
+    },
+    {
+        "label": "QValueAxis",
+        "importPath": "PyQt5.QtChart",
+        "description": "PyQt5.QtChart",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtChart",
+        "documentation": {}
+    },
+    {
+        "label": "SmartExcelImportDialog",
+        "importPath": "views.smart_excel_import_dialog",
+        "description": "views.smart_excel_import_dialog",
+        "isExtraImport": true,
+        "detail": "views.smart_excel_import_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ImportReportDialog",
+        "importPath": "views.import_report_dialog",
+        "description": "views.import_report_dialog",
+        "isExtraImport": true,
+        "detail": "views.import_report_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionsDialog",
+        "importPath": "views.transactions_dialog",
+        "description": "views.transactions_dialog",
+        "isExtraImport": true,
+        "detail": "views.transactions_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "FixReportDialog",
+        "importPath": "views.fix_report_dialog",
+        "description": "views.fix_report_dialog",
+        "isExtraImport": true,
+        "detail": "views.fix_report_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "FixReportDialog",
+        "importPath": "views.fix_report_dialog",
+        "description": "views.fix_report_dialog",
+        "isExtraImport": true,
+        "detail": "views.fix_report_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "UsersDialog",
+        "importPath": "views.users_dialog",
+        "description": "views.users_dialog",
+        "isExtraImport": true,
+        "detail": "views.users_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ProductsDialog",
+        "importPath": "views.products_dialog",
+        "description": "views.products_dialog",
+        "isExtraImport": true,
+        "detail": "views.products_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "apply_light_theme",
+        "importPath": "config.theme_manager",
+        "description": "config.theme_manager",
+        "isExtraImport": true,
+        "detail": "config.theme_manager",
+        "documentation": {}
+    },
+    {
+        "label": "apply_dark_theme",
+        "importPath": "config.theme_manager",
+        "description": "config.theme_manager",
+        "isExtraImport": true,
+        "detail": "config.theme_manager",
+        "documentation": {}
+    },
+    {
+        "label": "apply_global_style",
+        "importPath": "config.theme_manager",
+        "description": "config.theme_manager",
+        "isExtraImport": true,
+        "detail": "config.theme_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ProductsRecoveryDialog",
+        "importPath": "views.products_recovery_dialog",
+        "description": "views.products_recovery_dialog",
+        "isExtraImport": true,
+        "detail": "views.products_recovery_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ProductExitDialog",
+        "importPath": "views.product_exit_dialog",
+        "description": "views.product_exit_dialog",
+        "isExtraImport": true,
+        "detail": "views.product_exit_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ChartsTab",
+        "importPath": "views.dashboard_tabs.tab_charts",
+        "description": "views.dashboard_tabs.tab_charts",
+        "isExtraImport": true,
+        "detail": "views.dashboard_tabs.tab_charts",
+        "documentation": {}
+    },
+    {
+        "label": "SummaryTab",
+        "importPath": "views.dashboard_tabs.tab_summary",
+        "description": "views.dashboard_tabs.tab_summary",
+        "isExtraImport": true,
+        "detail": "views.dashboard_tabs.tab_summary",
+        "documentation": {}
+    },
+    {
+        "label": "LogsTab",
+        "importPath": "views.dashboard_tabs.tab_logs",
+        "description": "views.dashboard_tabs.tab_logs",
+        "isExtraImport": true,
+        "detail": "views.dashboard_tabs.tab_logs",
+        "documentation": {}
+    },
+    {
+        "label": "SettingsTab",
+        "importPath": "views.dashboard_tabs.tab_settings",
+        "description": "views.dashboard_tabs.tab_settings",
+        "isExtraImport": true,
+        "detail": "views.dashboard_tabs.tab_settings",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib",
+        "description": "matplotlib",
+        "detail": "matplotlib",
+        "documentation": {}
+    },
+    {
+        "label": "arabic_reshaper",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "arabic_reshaper",
+        "description": "arabic_reshaper",
+        "detail": "arabic_reshaper",
+        "documentation": {}
+    },
+    {
+        "label": "get_display",
+        "importPath": "bidi.algorithm",
+        "description": "bidi.algorithm",
+        "isExtraImport": true,
+        "detail": "bidi.algorithm",
+        "documentation": {}
+    },
+    {
+        "label": "init_database",
+        "importPath": "init_db",
+        "description": "init_db",
+        "isExtraImport": true,
+        "detail": "init_db",
+        "documentation": {}
+    },
+    {
+        "label": "database_exists",
+        "importPath": "init_db",
+        "description": "init_db",
+        "isExtraImport": true,
+        "detail": "init_db",
+        "documentation": {}
+    },
+    {
+        "label": "init_database",
+        "importPath": "init_db",
+        "description": "init_db",
+        "isExtraImport": true,
+        "detail": "init_db",
+        "documentation": {}
+    },
+    {
+        "label": "database_exists",
+        "importPath": "init_db",
+        "description": "init_db",
+        "isExtraImport": true,
+        "detail": "init_db",
+        "documentation": {}
+    },
+    {
+        "label": "initialize_database",
+        "importPath": "init_db",
+        "description": "init_db",
+        "isExtraImport": true,
+        "detail": "init_db",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.db_path",
+        "description": "config.db_path",
+        "isExtraImport": true,
+        "detail": "config.db_path",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "importPath": "config.db_path",
+        "description": "config.db_path",
+        "isExtraImport": true,
+        "detail": "config.db_path",
+        "documentation": {}
+    },
+    {
+        "label": "shutil",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "shutil",
+        "description": "shutil",
+        "detail": "shutil",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "ProductManager",
+        "importPath": "controllers.product_manager",
+        "description": "controllers.product_manager",
+        "isExtraImport": true,
+        "detail": "controllers.product_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ProductManager",
+        "importPath": "controllers.product_manager",
+        "description": "controllers.product_manager",
+        "isExtraImport": true,
+        "detail": "controllers.product_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ProductManager",
+        "importPath": "controllers.product_manager",
+        "description": "controllers.product_manager",
+        "isExtraImport": true,
+        "detail": "controllers.product_manager",
+        "documentation": {}
+    },
+    {
+        "label": "JalaliDate",
+        "importPath": "persiantools.jdatetime",
+        "description": "persiantools.jdatetime",
+        "isExtraImport": true,
+        "detail": "persiantools.jdatetime",
+        "documentation": {}
+    },
+    {
+        "label": "QPrinter",
+        "importPath": "PyQt5.QtPrintSupport",
+        "description": "PyQt5.QtPrintSupport",
+        "isExtraImport": true,
+        "detail": "PyQt5.QtPrintSupport",
+        "documentation": {}
+    },
+    {
+        "label": "hashlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "hashlib",
+        "description": "hashlib",
+        "detail": "hashlib",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "LoginDialog",
+        "importPath": "views.login_dialog",
+        "description": "views.login_dialog",
+        "isExtraImport": true,
+        "detail": "views.login_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "CentralDashboard",
+        "importPath": "views.central_dashboard",
+        "description": "views.central_dashboard",
+        "isExtraImport": true,
+        "detail": "views.central_dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "CentralDashboard",
+        "importPath": "views.central_dashboard",
+        "description": "views.central_dashboard",
+        "isExtraImport": true,
+        "detail": "views.central_dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "subprocess",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "subprocess",
+        "description": "subprocess",
+        "detail": "subprocess",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "config.config",
+        "description": "config.config",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent.parent\n# مسیر فایل SQL برای ساخت دیتابیس\nSCHEMA_PATH = BASE_DIR /\"config\"/ \"schema.sql\"\n# مسیر دیتابیس مرکزی پروژه\nDB_PATH = BASE_DIR /\"config\"/ \"warehouse.db\"\nREMEMBER_FILE = os.path.join(BASE_DIR, \"last_user.txt\")",
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "SCHEMA_PATH",
+        "kind": 5,
+        "importPath": "config.config",
+        "description": "config.config",
+        "peekOfCode": "SCHEMA_PATH = BASE_DIR /\"config\"/ \"schema.sql\"\n# مسیر دیتابیس مرکزی پروژه\nDB_PATH = BASE_DIR /\"config\"/ \"warehouse.db\"\nREMEMBER_FILE = os.path.join(BASE_DIR, \"last_user.txt\")",
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "DB_PATH",
+        "kind": 5,
+        "importPath": "config.config",
+        "description": "config.config",
+        "peekOfCode": "DB_PATH = BASE_DIR /\"config\"/ \"warehouse.db\"\nREMEMBER_FILE = os.path.join(BASE_DIR, \"last_user.txt\")",
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "REMEMBER_FILE",
+        "kind": 5,
+        "importPath": "config.config",
+        "description": "config.config",
+        "peekOfCode": "REMEMBER_FILE = os.path.join(BASE_DIR, \"last_user.txt\")",
+        "detail": "config.config",
+        "documentation": {}
+    },
+    {
+        "label": "UniversalDBConnector",
+        "kind": 6,
+        "importPath": "config.db_connector",
+        "description": "config.db_connector",
+        "peekOfCode": "class UniversalDBConnector:\n    def __init__(self, db_path=DB_PATH):\n        if not os.path.exists(db_path):\n            raise FileNotFoundError(f\"فایل دیتابیس یافت نشد: {db_path}\")\n        self.conn = sqlite3.connect(db_path)\n        self.cursor = self.conn.cursor()\n    def execute(self, query, params=None):\n        self.cursor.execute(query, params or ())\n        self.conn.commit()\n    def fetchall(self):",
+        "detail": "config.db_connector",
+        "documentation": {}
+    },
+    {
+        "label": "apply_global_style",
+        "kind": 2,
+        "importPath": "config.theme_manager",
+        "description": "config.theme_manager",
+        "peekOfCode": "def apply_global_style(app):\n    font = QFont(\"B Nazanin\", 12)\n    app.setFont(font)\n    app.setLayoutDirection(Qt.RightToLeft)\ndef apply_light_theme(app):\n    app.setStyleSheet(\"\"\"\n        QWidget {\n            background-color: #fdfdfd;\n            color: #2c3e50;\n            font-family: 'B Nazanin';",
+        "detail": "config.theme_manager",
+        "documentation": {}
+    },
+    {
+        "label": "apply_light_theme",
+        "kind": 2,
+        "importPath": "config.theme_manager",
+        "description": "config.theme_manager",
+        "peekOfCode": "def apply_light_theme(app):\n    app.setStyleSheet(\"\"\"\n        QWidget {\n            background-color: #fdfdfd;\n            color: #2c3e50;\n            font-family: 'B Nazanin';\n            font-size: 12pt;\n        }\n        QPushButton {\n            background-color: #3498db;",
+        "detail": "config.theme_manager",
+        "documentation": {}
+    },
+    {
+        "label": "apply_dark_theme",
+        "kind": 2,
+        "importPath": "config.theme_manager",
+        "description": "config.theme_manager",
+        "peekOfCode": "def apply_dark_theme(app):\n    app.setStyleSheet(\"\"\"\n        QWidget {\n            background-color: #2c3e50;\n            color: #ecf0f1;\n            font-family: 'B Nazanin';\n            font-size: 12pt;\n        }\n        QPushButton {\n            background-color: #2980b9;",
+        "detail": "config.theme_manager",
+        "documentation": {}
+    },
+    {
+        "label": "AuthManager",
+        "kind": 6,
+        "importPath": "controllers.auth_manager",
+        "description": "controllers.auth_manager",
+        "peekOfCode": "class AuthManager:\n    def __init__(self, db_path=DB_PATH):\n        self.conn = sqlite3.connect(db_path)\n        self.cursor = self.conn.cursor()\n        self.ensure_user_table()\n    def ensure_user_table(self):\n        \"\"\"ساخت جدول کاربران در صورت عدم وجود\"\"\"\n        self.cursor.execute(\"\"\"\n            CREATE TABLE IF NOT EXISTS users (\n                id INTEGER PRIMARY KEY AUTOINCREMENT,",
+        "detail": "controllers.auth_manager",
+        "documentation": {}
+    },
+    {
+        "label": "CategoryManager",
+        "kind": 6,
+        "importPath": "controllers.category_manager",
+        "description": "controllers.category_manager",
+        "peekOfCode": "class CategoryManager:\n    def __init__(self):\n        self.model = CategoryModel()\n    def get_all_categories(self):\n        try:\n            return self.model.get_all_categories()\n        except Exception as e:\n            print(f\"خطا در دریافت دسته‌بندی‌ها: {e}\")\n            return []",
+        "detail": "controllers.category_manager",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseInitializer",
+        "kind": 6,
+        "importPath": "controllers.database_initializer",
+        "description": "controllers.database_initializer",
+        "peekOfCode": "class DatabaseInitializer:\n    def __init__(self, db_path=\"warehouse.db\", schema_path=\"assets/schema.sql\"):\n        self.db_path = db_path\n        self.schema_path = schema_path\n    def check_and_create(self):\n        is_new = not os.path.exists(self.db_path)\n        conn = sqlite3.connect(self.db_path)\n        cursor = conn.cursor()\n        # فعال‌سازی کلیدهای خارجی\n        cursor.execute(\"PRAGMA foreign_keys = ON\")",
+        "detail": "controllers.database_initializer",
+        "documentation": {}
+    },
+    {
+        "label": "ProductManager",
+        "kind": 6,
+        "importPath": "controllers.product_manager",
+        "description": "controllers.product_manager",
+        "peekOfCode": "class ProductManager:\n    def __init__(self, error_handler=None):\n        self.conn = sqlite3.connect(DB_PATH, check_same_thread=False)\n        self.cursor = self.conn.cursor()\n        self.error_handler = error_handler\n    def generate_product_id(self, category_id):\n        year = jdatetime.date.today().year\n        self.cursor.execute(\"SELECT prefix FROM categories WHERE id = ?\", (category_id,))\n        result = self.cursor.fetchone()\n        prefix = result[0] if result and result[0] else \"GEN\"",
+        "detail": "controllers.product_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ProductManager",
+        "kind": 6,
+        "importPath": "controllers.report_manager",
+        "description": "controllers.report_manager",
+        "peekOfCode": "class ProductManager:\n    def __init__(self):\n        self.db_path = DB_PATH\n    def get_all_products(self):\n        conn = sqlite3.connect(self.db_path)\n        cursor = conn.cursor()\n        cursor.execute(\"\"\"\n            SELECT p.id, p.name, p.brand, p.quantity, p.price, p.description,\n                   c.name AS category, w.name AS warehouse\n            FROM products p",
+        "detail": "controllers.report_manager",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionsManager",
+        "kind": 6,
+        "importPath": "controllers.transactions_manager",
+        "description": "controllers.transactions_manager",
+        "peekOfCode": "class TransactionsManager:\n    def __init__(self):\n        self.model = TransactionsModel()\n    def get_all_transactions(self):\n        try:\n            return self.model.get_all_transactions()\n        except Exception as e:\n            print(f\"خطا در دریافت تراکنش‌ها: {e}\")\n            return []\n    def insert_transaction(self, data):",
+        "detail": "controllers.transactions_manager",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionManager",
+        "kind": 6,
+        "importPath": "controllers.transaction_manager",
+        "description": "controllers.transaction_manager",
+        "peekOfCode": "class TransactionManager:\n    def __init__(self):\n        self.transaction_model = TransactionModel()\n        self.product_model = ProductModel()\n        self.user_model = UserModel()\n    def get_products(self) -> List[Tuple[int, str]]:\n        \"\"\"📦 لیست کالاها برای لیست کشویی\"\"\"\n        return self.product_model.get_id_name_list()\n    def get_users(self) -> List[Tuple[int, str]]:\n        \"\"\"👤 لیست کاربران برای لیست کشویی\"\"\"",
+        "detail": "controllers.transaction_manager",
+        "documentation": {}
+    },
+    {
+        "label": "UnitManager",
+        "kind": 6,
+        "importPath": "controllers.unit_manager",
+        "description": "controllers.unit_manager",
+        "peekOfCode": "class UnitManager:\n    def __init__(self):\n        self.model = UnitModel()\n    def get_all_units(self):\n        try:\n            return self.model.get_all_units()\n        except Exception as e:\n            print(f\"خطا در دریافت واحدها: {e}\")\n            return []",
+        "detail": "controllers.unit_manager",
+        "documentation": {}
+    },
+    {
+        "label": "CategoryModel",
+        "kind": 6,
+        "importPath": "models.category_model",
+        "description": "models.category_model",
+        "peekOfCode": "class CategoryModel:\n    def __init__(self):\n        self.db = UniversalDBConnector()\n    def fetch_all(self):\n        query = \"SELECT id, name FROM categories ORDER BY name\"\n        self.db.execute(query)\n        return self.db.fetchall()\n    def get_id_name_list(self):\n        query = \"SELECT id, name FROM products ORDER BY name\"\n        self.db.execute(query)",
+        "detail": "models.category_model",
+        "documentation": {}
+    },
+    {
+        "label": "ProductModel",
+        "kind": 6,
+        "importPath": "models.product_model",
+        "description": "models.product_model",
+        "peekOfCode": "class ProductModel:\n    def _run_query_all(self, query: str, params: Optional[Union[List, Tuple]] = None) -> List[Tuple]:\n        try:\n            with UniversalDBConnector() as db:\n                db.execute(query, params)\n                return db.fetchall()\n        except Exception as e:\n            print(f\"❌ DB Error (all): {e}\")\n            return []\n    def _run_query_one(self, query: str, params: Optional[Union[List, Tuple]] = None) -> Optional[Tuple]:",
+        "detail": "models.product_model",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionModel",
+        "kind": 6,
+        "importPath": "models.transaction_model",
+        "description": "models.transaction_model",
+        "peekOfCode": "class TransactionModel:\n    def __init__(self):\n        self.db = UniversalDBConnector()\n    def _run_query_all(self, query: str, params: Optional[Union[List, Tuple]] = None) -> List[Tuple]:\n        try:\n            self.db.execute(query, params)\n            return self.db.fetchall()\n        except Exception as e:\n            print(f\"❌ DB Error (all): {e}\")\n            return []",
+        "detail": "models.transaction_model",
+        "documentation": {}
+    },
+    {
+        "label": "UnitModel",
+        "kind": 6,
+        "importPath": "models.unit_model",
+        "description": "models.unit_model",
+        "peekOfCode": "class UnitModel:\n    def __init__(self):\n        self.conn = sqlite3.connect(DB_PATH)\n        self.cursor = self.conn.cursor()\n    def get_all_units(self):\n        try:\n            self.cursor.execute(\"SELECT id, name FROM units WHERE is_active = 1\")\n            rows = self.cursor.fetchall()\n            return [{\"id\": row[0], \"name\": row[1]} for row in rows]\n        except Exception as e:",
+        "detail": "models.unit_model",
+        "documentation": {}
+    },
+    {
+        "label": "UserModel",
+        "kind": 6,
+        "importPath": "models.user_model",
+        "description": "models.user_model",
+        "peekOfCode": "class UserModel:\n    def __init__(self, db_path=\"database.db\"):\n        self.conn = sqlite3.connect(db_path)\n        self.cursor = self.conn.cursor()\n    def get_id_name_list(self):\n        \"\"\"برگرداندن لیست (id, username) برای لیست کشویی\"\"\"\n        self.cursor.execute(\"SELECT id, username FROM users\")\n        return self.cursor.fetchall()\n    def get_user_by_id(self, user_id):\n        \"\"\"گرفتن اطلاعات کامل یک کاربر\"\"\"",
+        "detail": "models.user_model",
+        "documentation": {}
+    },
+    {
+        "label": "WarehouseModel",
+        "kind": 6,
+        "importPath": "models.warehouse_model",
+        "description": "models.warehouse_model",
+        "peekOfCode": "class WarehouseModel:\n    def __init__(self):\n        self.db = UniversalDBConnector()\n    def fetch_all(self):\n        query = \"SELECT id, name FROM warehouses ORDER BY name\"\n        self.db.execute(query)\n        return self.db.fetchall()",
+        "detail": "models.warehouse_model",
+        "documentation": {}
+    },
+    {
+        "label": "ChartsTab",
+        "kind": 6,
+        "importPath": "views.dashboard_tabs.tab_charts",
+        "description": "views.dashboard_tabs.tab_charts",
+        "peekOfCode": "class ChartsTab(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.report = ReportManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        grid = QGridLayout()\n        # نمودار دسته‌بندی کالاها\n        self.canvas_cat = FigureCanvas(Figure(figsize=(4, 3)))",
+        "detail": "views.dashboard_tabs.tab_charts",
+        "documentation": {}
+    },
+    {
+        "label": "LogsTab",
+        "kind": 6,
+        "importPath": "views.dashboard_tabs.tab_logs",
+        "description": "views.dashboard_tabs.tab_logs",
+        "peekOfCode": "class LogsTab(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.trans = TransactionManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        layout.addWidget(QLabel(\"🔄 آخرین تراکنش‌ها\"))\n        self.table = QTableView()\n        self.model = QStandardItemModel()",
+        "detail": "views.dashboard_tabs.tab_logs",
+        "documentation": {}
+    },
+    {
+        "label": "SettingsTab",
+        "kind": 6,
+        "importPath": "views.dashboard_tabs.tab_settings",
+        "description": "views.dashboard_tabs.tab_settings",
+        "peekOfCode": "class SettingsTab(QWidget):\n    filters_applied = pyqtSignal(dict)  # سیگنال برای ارسال تنظیمات به تب‌های دیگر\n    def __init__(self):\n        super().__init__()\n        self.report = ReportManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        # فیلتر تاریخ\n        date_layout = QHBoxLayout()",
+        "detail": "views.dashboard_tabs.tab_settings",
+        "documentation": {}
+    },
+    {
+        "label": "SummaryTab",
+        "kind": 6,
+        "importPath": "views.dashboard_tabs.tab_summary",
+        "description": "views.dashboard_tabs.tab_summary",
+        "peekOfCode": "class SummaryTab(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.report = ReportManager()\n        self.trans = TransactionManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        self.lbl_products = QLabel()\n        self.lbl_users = QLabel()",
+        "detail": "views.dashboard_tabs.tab_summary",
+        "documentation": {}
+    },
+    {
+        "label": "AdvancedTransactionDialog",
+        "kind": 6,
+        "importPath": "views.advanced_transaction_dialog",
+        "description": "views.advanced_transaction_dialog",
+        "peekOfCode": "class AdvancedTransactionDialog(QDialog):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"ثبت تراکنش جدید\")\n        self.setFixedSize(400, 350)\n        self.manager = TransactionManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        form = QFormLayout()",
+        "detail": "views.advanced_transaction_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "CentralDashboard",
+        "kind": 6,
+        "importPath": "views.central_dashboard",
+        "description": "views.central_dashboard",
+        "peekOfCode": "class CentralDashboard(QWidget):\n    def __init__(self, logged_in_user_id, user_name=None, parent=None):\n        super().__init__(parent)\n        self.logged_in_user_id = logged_in_user_id\n        self.user_name = user_name\n        self.db_path = DB_PATH\n        # سایز بزرگ شبیه container-fluid بوت‌استرپ\n        self.setWindowTitle(\"📊 داشبورد مرکزی\")\n        self.setMinimumSize(1400, 850)\n        self.setFont(QFont(\"B Nazanin\", 15))",
+        "detail": "views.central_dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "DashboardDialog",
+        "kind": 6,
+        "importPath": "views.dashboard_dialog",
+        "description": "views.dashboard_dialog",
+        "peekOfCode": "class DashboardDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"📊 داشبورد مدیریتی تب‌دار\")\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        self.tabs = QTabWidget()\n        self.tabs.addTab(SummaryTab(), \"📋 خلاصه\")\n        self.tabs.addTab(ChartsTab(), \"📈 نمودارها\")",
+        "detail": "views.dashboard_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "DashboardGraphicDialog",
+        "kind": 6,
+        "importPath": "views.dashboard_graphic_dialog",
+        "description": "views.dashboard_graphic_dialog",
+        "peekOfCode": "class DashboardGraphicDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"📊 داشبورد گرافیکی انبار\")\n        self.setFixedSize(800, 600)\n        self.setLayoutDirection(Qt.RightToLeft)\n        self.report = ReportManager()\n        self.init_ui()\n    def init_ui(self):\n        main_layout = QVBoxLayout()",
+        "detail": "views.dashboard_graphic_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.rcParams['font.family']",
+        "kind": 5,
+        "importPath": "views.dashboard_graphic_dialog",
+        "description": "views.dashboard_graphic_dialog",
+        "peekOfCode": "matplotlib.rcParams['font.family'] = 'B Nazanin'\nmatplotlib.rcParams['axes.unicode_minus'] = False\nclass DashboardGraphicDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"📊 داشبورد گرافیکی انبار\")\n        self.setFixedSize(800, 600)\n        self.setLayoutDirection(Qt.RightToLeft)\n        self.report = ReportManager()\n        self.init_ui()",
+        "detail": "views.dashboard_graphic_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.rcParams['axes.unicode_minus']",
+        "kind": 5,
+        "importPath": "views.dashboard_graphic_dialog",
+        "description": "views.dashboard_graphic_dialog",
+        "peekOfCode": "matplotlib.rcParams['axes.unicode_minus'] = False\nclass DashboardGraphicDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"📊 داشبورد گرافیکی انبار\")\n        self.setFixedSize(800, 600)\n        self.setLayoutDirection(Qt.RightToLeft)\n        self.report = ReportManager()\n        self.init_ui()\n    def init_ui(self):",
+        "detail": "views.dashboard_graphic_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseAlertDialog",
+        "kind": 6,
+        "importPath": "views.database_alert_dialog",
+        "description": "views.database_alert_dialog",
+        "peekOfCode": "class DatabaseAlertDialog(QDialog):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"🛠️ بررسی دیتابیس\")\n        self.setWindowModality(Qt.ApplicationModal) # pyright: ignore[reportAttributeAccessIssue]\n        self.resize(400, 150)\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        self.label = QLabel(\"❗ دیتابیس پروژه یافت نشد.\\nآیا مایل به ساخت دیتابیس جدید هستید؟\")",
+        "detail": "views.database_alert_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "DatabaseManagerDialog",
+        "kind": 6,
+        "importPath": "views.database_manager_dialog",
+        "description": "views.database_manager_dialog",
+        "peekOfCode": "class DatabaseManagerDialog(QDialog):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"🛠️ مدیریت پیشرفته دیتابیس\")\n        self.resize(600, 500)\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        self.env_selector = QComboBox()\n        self.env_selector.addItems([\"dev\", \"test\", \"prod\"])",
+        "detail": "views.database_manager_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ExcelImportDialog",
+        "kind": 6,
+        "importPath": "views.excel_import_dialog",
+        "description": "views.excel_import_dialog",
+        "peekOfCode": "class ExcelImportDialog(QDialog):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"ورود هوشمند اکسل\")\n        self.setFixedSize(850, 600)\n        self.db_path = Path(__file__).resolve().parent.parent / \"warehouse.db\"\n        self.excel_path = None\n        self.mapped_columns = {}\n        self.layout = QVBoxLayout()\n        self.setLayout(self.layout)",
+        "detail": "views.excel_import_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "COLUMN_ALIASES",
+        "kind": 5,
+        "importPath": "views.excel_import_dialog",
+        "description": "views.excel_import_dialog",
+        "peekOfCode": "COLUMN_ALIASES = {\n    \"name\": [\"نام کالا\", \"کالا\", \"محصول\"],\n    \"brand\": [\"برند\", \"مارک\"],\n    \"serial_number\": [\"سریال\", \"شماره سریال\"],\n    \"financial_tag\": [\"تگ مالی\", \"شماره اموال\"],\n    \"sd_number\": [\"شماره SD\", \"درخواست\"],\n    \"user_name\": [\"تحویل دهنده\", \"کاربر تحویل دهنده\"],\n    \"receiver_name\": [\"تحویل گیرنده\", \"کاربر تحویل گیرنده\"],\n    \"delivery_date\": [\"تاریخ\", \"تاریخ تحویل\"],\n    \"description\": [\"توضیحات\", \"شرح\"]",
+        "detail": "views.excel_import_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "FixReportDialog",
+        "kind": 6,
+        "importPath": "views.fix_report_dialog",
+        "description": "views.fix_report_dialog",
+        "peekOfCode": "class FixReportDialog(QDialog):\n    def __init__(self, report_path=\"logs/fix_log.txt\"):\n        super().__init__()\n        self.setWindowTitle(\"📄 گزارش اصلاح‌شده‌ها\")\n        self.setFixedSize(850, 600)\n        self.report_path = Path(report_path)\n        self.layout = QVBoxLayout()\n        self.setLayout(self.layout)\n        self.label = QLabel(\"✅ ردیف‌های اصلاح‌شده:\")\n        self.layout.addWidget(self.label)",
+        "detail": "views.fix_report_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ImportFixDialog",
+        "kind": 6,
+        "importPath": "views.import_fix_dialog",
+        "description": "views.import_fix_dialog",
+        "peekOfCode": "class ImportFixDialog(QDialog):\n    def __init__(self, excel_path, mapped_columns, db_path, parent=None):\n        super().__init__(parent)\n        self.setWindowTitle(\"🛠 اصلاح داده‌های ردشده\")\n        self.setFixedSize(900, 600)\n        self.excel_path = excel_path\n        self.mapped = mapped_columns\n        self.db_path = db_path\n        self.layout = QVBoxLayout()\n        self.setLayout(self.layout)",
+        "detail": "views.import_fix_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ImportReportDialog",
+        "kind": 6,
+        "importPath": "views.import_report_dialog",
+        "description": "views.import_report_dialog",
+        "peekOfCode": "class ImportReportDialog(QDialog):\n    def __init__(self, report_path=\"logs/import_log.txt\"):\n        super().__init__()\n        self.setWindowTitle(\"📄 گزارش ورود اکسل\")\n        self.setFixedSize(850, 600)\n        self.report_path = Path(report_path)\n        self.db_path = Path(__file__).resolve().parent.parent / \"warehouse.db\"\n        self.excel_path = Path(__file__).resolve().parent.parent / \"incoming_excels/file.xlsx\"\n        self.layout = QVBoxLayout()\n        self.setLayout(self.layout)",
+        "detail": "views.import_report_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "LoginDialog",
+        "kind": 6,
+        "importPath": "views.login_dialog",
+        "description": "views.login_dialog",
+        "peekOfCode": "class LoginDialog(QDialog):\n    def __init__(self, db_path=DB_PATH, parent=None):\n        super().__init__(parent)\n        self.setFont(QFont(\"B Nazanin\", 12))\n        self.setLayoutDirection(Qt.RightToLeft)\n        self.setStyleSheet(\"\"\"\n            QLabel, QLineEdit, QPushButton {\n                font-family: 'B Nazanin';\n                font-size: 12pt;\n            }",
+        "detail": "views.login_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ProductsDialog",
+        "kind": 6,
+        "importPath": "views.products_dialog",
+        "description": "views.products_dialog",
+        "peekOfCode": "class ProductsDialog(QDialog):\n    def __init__(self, parent=None):\n        super().__init__(parent)\n        self.setWindowTitle(\"📦 مدیریت کالاها\")\n        self.setFixedSize(1100, 650)\n        self.setFont(QFont(\"B Nazanin\", 12))\n        self.setLayoutDirection(Qt.RightToLeft)\n        self.controller = ProductManager(error_handler=self.show_error)\n        self.init_ui()\n    def show_error(self, message: str):",
+        "detail": "views.products_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ProductsRecoveryDialog",
+        "kind": 6,
+        "importPath": "views.products_recovery_dialog",
+        "description": "views.products_recovery_dialog",
+        "peekOfCode": "class ProductsRecoveryDialog(QDialog):\n    def __init__(self, parent=None):\n        super().__init__(parent)\n        self.setWindowTitle(\"♻️ بازیابی کالاهای غیرفعال\")\n        self.setFixedSize(1000, 600)\n        self.setFont(QFont(\"B Nazanin\", 12))\n        self.setLayoutDirection(Qt.RightToLeft)\n        self.controller = ProductManager(error_handler=self.show_error)\n        self.init_ui()\n    def show_error(self, message):",
+        "detail": "views.products_recovery_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ProductExitDialog",
+        "kind": 6,
+        "importPath": "views.product_exit_dialog",
+        "description": "views.product_exit_dialog",
+        "peekOfCode": "class ProductExitDialog(QDialog):\n    def __init__(self, logged_in_user_id, parent=None):\n        super().__init__(parent)\n        self.setWindowTitle(\"🚚 خروج کالا از انبار\")\n        self.setFixedSize(900, 700)\n        self.setFont(QFont(\"B Nazanin\", 12))\n        self.setLayoutDirection(Qt.RightToLeft)\n        self.controller = ProductManager()\n        self.delivered_by_id = logged_in_user_id\n        self.selected_product_id = None",
+        "detail": "views.product_exit_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ReportsDialog",
+        "kind": 6,
+        "importPath": "views.reports_dialog",
+        "description": "views.reports_dialog",
+        "peekOfCode": "class ReportsDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"📊 گزارش‌گیری کالاها\")\n        self.controller = ReportManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        # فیلترها\n        self.category_combo = QComboBox()",
+        "detail": "views.reports_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ReportChartDialog",
+        "kind": 6,
+        "importPath": "views.report_chart_dialog",
+        "description": "views.report_chart_dialog",
+        "peekOfCode": "class ReportChartDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"📈 نمودار گزارش کالاها\")\n        self.controller = ReportManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        self.canvas = FigureCanvas(Figure(figsize=(6, 4)))\n        layout.addWidget(self.canvas)",
+        "detail": "views.report_chart_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "SmartExcelImportDialog",
+        "kind": 6,
+        "importPath": "views.smart_excel_import_dialog",
+        "description": "views.smart_excel_import_dialog",
+        "peekOfCode": "class SmartExcelImportDialog(QDialog):\n    def __init__(self, parent=None):\n        super().__init__(parent)\n        self.setWindowTitle(\"📁 ورود اکسل\")\n        self.setFixedSize(300, 150)\n        layout = QVBoxLayout()\n        self.setLayout(layout)\n        label = QLabel(\"✅ فرم ورود اکسل آماده‌ست\")\n        layout.addWidget(label)\n        close_btn = QPushButton(\"بستن\")",
+        "detail": "views.smart_excel_import_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "create_splash",
+        "kind": 2,
+        "importPath": "views.splash_screen",
+        "description": "views.splash_screen",
+        "peekOfCode": "def create_splash():\n    # بارگذاری تصویر لوگو\n    pixmap = QPixmap(\"assets/logo.png\")\n    if pixmap.isNull():\n        raise FileNotFoundError(\"❌ تصویر logo.png پیدا نشد در مسیر assets/\")\n    # ساخت splash با فلگ‌های مناسب\n    splash = QSplashScreen(pixmap)\n    splash.setWindowFlags(Qt.WindowStaysOnTopHint | Qt.FramelessWindowHint) # pyright: ignore[reportAttributeAccessIssue]\n    splash.setWindowOpacity(0.95)\n    splash.show()",
+        "detail": "views.splash_screen",
+        "documentation": {}
+    },
+    {
+        "label": "TimelineChartDialog",
+        "kind": 6,
+        "importPath": "views.timeline_chart_dialog",
+        "description": "views.timeline_chart_dialog",
+        "peekOfCode": "class TimelineChartDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"⏳ روند ورود/خروج کالاها\")\n        self.controller = ReportManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        self.canvas = FigureCanvas(Figure(figsize=(6, 4)))\n        layout.addWidget(self.canvas)",
+        "detail": "views.timeline_chart_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionsDialog",
+        "kind": 6,
+        "importPath": "views.transactions_dialog",
+        "description": "views.transactions_dialog",
+        "peekOfCode": "class TransactionsDialog(QDialog):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"🚚 فرم تحویل کالا\")\n        self.setFixedSize(900, 600)\n        self.layout = QVBoxLayout()\n        self.setLayout(self.layout)\n        self.table = QTableWidget()\n        self.layout.addWidget(self.table)\n        # تعریف مسیر دیتابیس",
+        "detail": "views.transactions_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "TransactionManager",
+        "kind": 6,
+        "importPath": "views.transaction_manager",
+        "description": "views.transaction_manager",
+        "peekOfCode": "class TransactionManager:\n    def __init__(self):\n        self.transaction_model = TransactionModel()\n        self.product_model = ProductModel()\n        self.user_model = UserModel()\n    def get_products(self):\n        return self.product_model.get_id_name_list()\n    def get_users(self):\n        return self.user_model.get_id_name_list()\n    def get_product_quantity(self, product_id):",
+        "detail": "views.transaction_manager",
+        "documentation": {}
+    },
+    {
+        "label": "UsersDialog",
+        "kind": 6,
+        "importPath": "views.users_dialog",
+        "description": "views.users_dialog",
+        "peekOfCode": "class UsersDialog(QDialog):\n    def __init__(self, parent=None):\n        super().__init__(parent)\n        self.setWindowTitle(\"👤 مدیریت کاربران\")\n        self.setFixedSize(600, 450)\n        self.db_path = DB_PATH\n        layout = QVBoxLayout()\n        self.setLayout(layout)\n        self.table = QTableWidget()\n        self.table.setColumnCount(4)",
+        "detail": "views.users_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "ValidateDocumentDialog",
+        "kind": 6,
+        "importPath": "views.validate_document_dialog",
+        "description": "views.validate_document_dialog",
+        "peekOfCode": "class ValidateDocumentDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"🛡️ اعتبارسنجی سند تراکنش\")\n        self.controller = TransactionManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        self.product_combo = QComboBox()\n        self.action_combo = QComboBox()",
+        "detail": "views.validate_document_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "WarehouseChartDialog",
+        "kind": 6,
+        "importPath": "views.warehouse_chart_dialog",
+        "description": "views.warehouse_chart_dialog",
+        "peekOfCode": "class WarehouseChartDialog(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"📦 نمودار موجودی انبارها\")\n        self.controller = ReportManager()\n        self.init_ui()\n    def init_ui(self):\n        layout = QVBoxLayout()\n        self.canvas = FigureCanvas(Figure(figsize=(6, 4)))\n        layout.addWidget(self.canvas)",
+        "detail": "views.warehouse_chart_dialog",
+        "documentation": {}
+    },
+    {
+        "label": "initialize_database",
+        "kind": 2,
+        "importPath": "init_db",
+        "description": "init_db",
+        "peekOfCode": "def initialize_database(parent=None):\n    if not DB_PATH.exists():\n        try:\n            conn = sqlite3.connect(DB_PATH)\n            with open(SCHEMA_PATH, \"r\", encoding=\"utf-8\") as f:\n                sql_script = f.read()\n            conn.executescript(sql_script)\n            conn.close()\n            QMessageBox.information(\n                parent,",
+        "detail": "init_db",
+        "documentation": {}
+    },
+    {
+        "label": "show_message",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def show_message(title, message, icon=QMessageBox.Information):\n    msg = QMessageBox()\n    msg.setIcon(icon)\n    msg.setWindowTitle(title)\n    msg.setText(message)\n    msg.exec_()\ndef load_stylesheet(app):\n    qss_path = BASE_DIR / \"config\" / \"style.qss\"\n    if qss_path.exists():\n        with open(qss_path, \"r\", encoding=\"utf-8\") as f:",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "load_stylesheet",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def load_stylesheet(app):\n    qss_path = BASE_DIR / \"config\" / \"style.qss\"\n    if qss_path.exists():\n        with open(qss_path, \"r\", encoding=\"utf-8\") as f:\n            app.setStyleSheet(f.read())\ndef main():\n    app = QApplication(sys.argv)\n    app.setFont(QFont(\"B Nazanin\", 13))\n    app.setLayoutDirection(Qt.RightToLeft) # type: ignore\n    # تم مرکزی (سراسری) را فقط اینجا ست کن و در هیچ فرم دیگری تغییر نده",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def main():\n    app = QApplication(sys.argv)\n    app.setFont(QFont(\"B Nazanin\", 13))\n    app.setLayoutDirection(Qt.RightToLeft) # type: ignore\n    # تم مرکزی (سراسری) را فقط اینجا ست کن و در هیچ فرم دیگری تغییر نده\n    app.setStyleSheet(\"\")\n    from config.theme_manager import apply_light_theme\n    apply_light_theme(app)\n    load_stylesheet(app)\n    # بررسی و ساخت دیتابیس",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "PackageManager",
+        "kind": 6,
+        "importPath": "package_manager",
+        "description": "package_manager",
+        "peekOfCode": "class PackageManager(QWidget):\n    def __init__(self):\n        super().__init__()\n        self.setWindowTitle(\"📦 ابزار مدیریت پکیج‌های پایتون\")\n        self.setGeometry(300, 300, 700, 500)\n        self.layout = QVBoxLayout()\n        self.search_bar = QLineEdit()\n        self.search_bar.setPlaceholderText(\"🔍 جستجو در پکیج‌ها...\")\n        self.package_list = QListWidget()\n        self.output = QTextEdit()",
+        "detail": "package_manager",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "run_dashboard",
+        "description": "run_dashboard",
+        "peekOfCode": "app = QApplication([])\ndashboard = CentralDashboard()\ndashboard.show()\napp.exec_()",
+        "detail": "run_dashboard",
+        "documentation": {}
+    },
+    {
+        "label": "dashboard",
+        "kind": 5,
+        "importPath": "run_dashboard",
+        "description": "run_dashboard",
+        "peekOfCode": "dashboard = CentralDashboard()\ndashboard.show()\napp.exec_()",
+        "detail": "run_dashboard",
+        "documentation": {}
+    }
+]
