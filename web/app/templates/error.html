@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}{{ code }} — خطا{% endblock %}
+{% block content %}
+<div class="text-center py-5">
+    <h1 class="display-3 fw-bold text-danger">{{ code }}</h1>
+    <h4>{{ title }}</h4>
+    <p class="text-muted">{{ message }}</p>
+    <a href="/" class="btn btn-primary mt-3">بازگشت به داشبورد</a>
+</div>
+{% endblock %}

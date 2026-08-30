@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}گزارش تحویل‌ها{% endblock %}
+{% block content %}
+<h3 class="mb-4">🚚 گزارش تحویل و بازگشت کالا</h3>
+<div class="card"><div class="table-responsive">
+<table class="table table-hover mb-0">
+    <thead><tr>
+        <th>تاریخ</th><th>کالا</th><th>انبار</th><th>نوع</th><th>تعداد</th>
+        <th>تحویل‌دهنده</th><th>تحویل‌گیرنده</th><th>شماره سند</th><th>توضیح</th>
+    </tr></thead>
+    <tbody>
+    {% for d in deliveries %}
+    <tr>
+        <td><small>{{ d.created_at | fa_dt }}</small></td>
+        <td>{{ d.product.name if d.product else '—' }} <small class="text-muted d-block">{{ d.product.code if d.product else '' }}</small></td>
+        <td>{{ d.warehouse.name if d.warehouse else '—' }}</td>
+        <td>{% if d.action == 'deliver' %}<span class="badge bg-warning text-dark">تحویل</span>
+            {% else %}<span class="badge bg-info text-dark">بازگشت</span>{% endif %}</td>
+        <td>{{ d.quantity }}</td>
+        <td>{{ d.deliverer.full_name if d.deliverer else '—' }}</td>
+        <td>{{ d.receiver.full_name if d.receiver else '—' }}</td>
+        <td><small>{{ d.ticket_number or '—' }}</small></td>
+        <td><small>{{ d.note or '—' }}</small></td>
+    </tr>
+    {% else %}
+    <tr><td colspan="9" class="text-center text-muted py-4">سندی ثبت نشده است</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div></div>
+{% endblock %}

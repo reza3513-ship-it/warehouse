@@ -1,0 +1,31 @@
+:root {
+    --brand: #2563eb;
+    --brand-dark: #1e40af;
+}
+
+body {
+    font-family: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+    background: #f4f6fb;
+}
+
+.navbar-brand { font-weight: 800; }
+.stat-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(30, 64, 175, 0.08);
+    transition: transform .15s ease;
+}
+.stat-card:hover { transform: translateY(-3px); }
+.stat-card .icon { font-size: 2rem; }
+.stat-card .value { font-size: 1.7rem; font-weight: 800; }
+
+.card { border-radius: 14px; }
+.card-header { font-weight: 700; background: #fff; border-bottom: 1px solid #eef1f6; }
+
+.table thead th {
+    background: #f8fafc;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.badge-soft { font-weight: 600; }
+code { color: var(--brand-dark); }

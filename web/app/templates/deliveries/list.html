@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}تحویل کالا{% endblock %}
+{% block content %}
+<h3 class="mb-4">🚚 تحویل کالا بین کاربران</h3>
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="card"><div class="card-header">سند تحویل جدید</div><div class="card-body">
+            <form method="post" action="/deliveries">
+                <div class="mb-3"><label class="form-label">کالا *</label>
+                    <select class="form-select" name="product_id" required>
+                        {% for p in products %}
+                        <option value="{{ p.id }}">{{ p.name }} ({{ p.code }})</option>
+                        {% endfor %}
+                    </select></div>
+                <div class="mb-3"><label class="form-label">از انبار *</label>
+                    <select class="form-select" name="warehouse_id" required>
+                        {% for w in warehouses %}<option value="{{ w.id }}">{{ w.name }}</option>{% endfor %}
+                    </select></div>
+                <div class="mb-3"><label class="form-label">نوع *</label>
+                    <select class="form-select" name="action">
+                        <option value="deliver">تحویل (خروج از انبار)</option>
+                        <option value="return">بازگشت (ورود به انبار)</option>
+                    </select></div>
+                <div class="mb-3"><label class="form-label">تعداد *</label>
+                    <input type="number" min="1" class="form-control" name="quantity" required></div>
+                <div class="mb-3"><label class="form-label">تحویل‌دهنده *</label>
+                    <select class="form-select" name="delivered_by" required>
+                        {% for u in users %}<option value="{{ u.id }}">{{ u.full_name }}</option>{% endfor %}
+                    </select></div>
+                <div class="mb-3"><label class="form-label">تحویل‌گیرنده *</label>
+                    <select class="form-select" name="received_by" required>
+                        {% for u in users %}<option value="{{ u.id }}">{{ u.full_name }}</option>{% endfor %}
+                    </select></div>
+                <div class="mb-3"><label class="form-label">شماره سند</label>
+                    <input class="form-control" name="ticket_number"></div>
+                <div class="mb-3"><label class="form-label">توضیحات</label>
+                    <textarea class="form-control" name="note" rows="2"></textarea></div>
+                <button class="btn btn-primary">ثبت سند</button>
+            </form>
+        </div></div>
+    </div>
+    <div class="col-lg-8">
+        <div class="card"><div class="card-header">اسناد تحویل</div><div class="table-responsive">
+        <table class="table table-hover table-sm mb-0">
+            <thead><tr><th>تاریخ</th><th>کالا</th><th>نوع</th><th>تعداد</th><th>تحویل‌دهنده</th><th>گیرنده</th><th>سند</th></tr></thead>
+            <tbody>
+            {% for d in deliveries %}
+            <tr>
+                <td><small>{{ d.created_at | fa_dt }}</small></td>
+                <td>{{ d.product.name if d.product else '—' }}</td>
+                <td>{% if d.action == 'deliver' %}<span class="badge bg-warning text-dark">تحویل</span>
+                    {% else %}<span class="badge bg-info text-dark">بازگشت</span>{% endif %}</td>
+                <td>{{ d.quantity }}</td>
+                <td>{{ d.deliverer.full_name if d.deliverer else '—' }}</td>
+                <td>{{ d.receiver.full_name if d.receiver else '—' }}</td>
+                <td><small>{{ d.ticket_number or '—' }}</small></td>
+            </tr>
+            {% else %}
+            <tr><td colspan="7" class="text-center text-muted py-4">سندی ثبت نشده است</td></tr>
+            {% endfor %}
+            </tbody>
+        </table>
+        </div></div>
+    </div>
+</div>
+{% endblock %}

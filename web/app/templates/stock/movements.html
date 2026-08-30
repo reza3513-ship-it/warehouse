@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}ورود / خروج کالا{% endblock %}
+{% block content %}
+<h3 class="mb-4">🔄 ورود / خروج / بازگشت کالا</h3>
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="card"><div class="card-header">ثبت تراکنش جدید</div><div class="card-body">
+            <form method="post" action="/stock/movements">
+                <div class="mb-3"><label class="form-label">کالا *</label>
+                    <select class="form-select" name="product_id" required>
+                        {% for p in products if p.is_active %}
+                        <option value="{{ p.id }}">{{ p.name }} ({{ p.code }}) — موجودی: {{ p.total_quantity }}</option>
+                        {% endfor %}
+                    </select></div>
+                <div class="mb-3"><label class="form-label">انبار *</label>
+                    <select class="form-select" name="warehouse_id" required>
+                        {% for w in warehouses %}<option value="{{ w.id }}">{{ w.name }}</option>{% endfor %}
+                    </select></div>
+                <div class="mb-3"><label class="form-label">نوع عملیات *</label>
+                    <select class="form-select" name="action_type" required>
+                        <option value="entry">ورود به انبار</option>
+                        <option value="exit">خروج از انبار</option>
+                        <option value="return">بازگشت به انبار</option>
+                    </select></div>
+                <div class="mb-3"><label class="form-label">تعداد *</label>
+                    <input type="number" min="1" class="form-control" name="quantity" required></div>
+                <div class="mb-3"><label class="form-label">شماره سند</label>
+                    <input class="form-control" name="ticket_number"></div>
+                <div class="mb-3"><label class="form-label">توضیحات</label>
+                    <textarea class="form-control" name="note" rows="2"></textarea></div>
+                <button class="btn btn-primary">ثبت تراکنش</button>
+            </form>
+        </div></div>
+    </div>
+    <div class="col-lg-8">
+        <div class="card"><div class="card-header">آخرین تراکنش‌ها</div><div class="table-responsive">
+        <table class="table table-hover table-sm mb-0">
+            <thead><tr><th>تاریخ</th><th>کالا</th><th>انبار</th><th>عملیات</th><th>تعداد</th><th>قبل→بعد</th><th>سند</th></tr></thead>
+            <tbody>
+            {% for log in logs %}
+            <tr>
+                <td><small>{{ log.created_at | fa_dt }}</small></td>
+                <td>{{ log.product.name if log.product else '—' }}</td>
+                <td>{{ log.warehouse.name if log.warehouse else '—' }}</td>
+                <td>
+                    {% if log.action_type == 'entry' %}<span class="badge bg-success">ورود</span>
+                    {% elif log.action_type == 'exit' %}<span class="badge bg-danger">خروج</span>
+                    {% else %}<span class="badge bg-info text-dark">بازگشت</span>{% endif %}
+                </td>
+                <td>{{ log.quantity }}</td>
+                <td>{{ log.quantity_before }} → {{ log.quantity_after }}</td>
+                <td><small>{{ log.ticket_number or '—' }}</small></td>
+            </tr>
+            {% else %}
+            <tr><td colspan="7" class="text-center text-muted py-4">تراکنشی ثبت نشده است</td></tr>
+            {% endfor %}
+            </tbody>
+        </table>
+        </div></div>
+    </div>
+</div>
+{% endblock %}

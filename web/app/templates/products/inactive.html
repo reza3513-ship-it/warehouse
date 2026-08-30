@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}کالاهای غیرفعال{% endblock %}
+{% block content %}
+<h3 class="mb-4">♻️ کالاهای غیرفعال (حذف‌شده)</h3>
+<div class="card"><div class="table-responsive">
+<table class="table table-hover align-middle mb-0">
+    <thead><tr><th>کد</th><th>نام</th><th>برند</th><th>دسته</th><th></th></tr></thead>
+    <tbody>
+    {% for p in products %}
+    <tr>
+        <td><code>{{ p.code }}</code></td>
+        <td>{{ p.name }}</td>
+        <td>{{ p.brand or '—' }}</td>
+        <td>{{ p.category.name if p.category else '—' }}</td>
+        <td>
+            <form method="post" action="/products/{{ p.id }}/reactivate">
+                <button class="btn btn-sm btn-success">بازیابی</button>
+            </form>
+        </td>
+    </tr>
+    {% else %}
+    <tr><td colspan="5" class="text-center text-muted py-4">کالای غیرفعالی وجود ندارد</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div></div>
+{% endblock %}

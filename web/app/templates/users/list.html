@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}مدیریت کاربران{% endblock %}
+{% block content %}
+<h3 class="mb-4">👤 مدیریت کاربران</h3>
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="card"><div class="card-header">کاربر جدید</div><div class="card-body">
+            <form method="post" action="/users">
+                <div class="mb-2"><label class="form-label">نام کاربری *</label>
+                    <input class="form-control" name="username" required></div>
+                <div class="mb-2"><label class="form-label">نام کامل *</label>
+                    <input class="form-control" name="full_name" required></div>
+                <div class="mb-2"><label class="form-label">ایمیل</label>
+                    <input class="form-control" name="email" type="email"></div>
+                <div class="mb-2"><label class="form-label">رمز عبور *</label>
+                    <input class="form-control" type="password" name="password" required></div>
+                <div class="mb-3"><label class="form-label">نقش</label>
+                    <select class="form-select" name="role">
+                        <option value="operator">اپراتور</option>
+                        <option value="admin">مدیر</option>
+                    </select></div>
+                <button class="btn btn-primary">افزودن کاربر</button>
+            </form>
+        </div></div>
+    </div>
+    <div class="col-lg-8">
+        <div class="card"><div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+            <thead><tr><th>نام کاربری</th><th>نام کامل</th><th>ایمیل</th><th>نقش</th><th>وضعیت</th><th></th></tr></thead>
+            <tbody>
+            {% for u in users %}
+            <tr>
+                <td><code>{{ u.username }}</code></td>
+                <td>{{ u.full_name }}</td>
+                <td>{{ u.email or '—' }}</td>
+                <td>{% if u.role == 'admin' %}<span class="badge bg-danger">مدیر</span>{% else %}<span class="badge bg-secondary">اپراتور</span>{% endif %}</td>
+                <td>{% if u.is_active %}<span class="badge bg-success">فعال</span>{% else %}<span class="badge bg-secondary">غیرفعال</span>{% endif %}</td>
+                <td class="text-nowrap">
+                    <form method="post" action="/users/{{ u.id }}/toggle" class="d-inline">
+                        <button class="btn btn-sm btn-outline-secondary">{{ 'غیرفعال' if u.is_active else 'فعال' }}</button>
+                    </form>
+                    <form method="post" action="/users/{{ u.id }}/reset-password" class="d-flex gap-1 d-inline-flex">
+                        <input type="password" name="new_password" class="form-control form-control-sm" style="width:110px" placeholder="رمز جدید" minlength="4">
+                        <button class="btn btn-sm btn-outline-warning text-nowrap">🔑 رمز</button>
+                    </form>
+                </td>
+            </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+        </div></div>
+    </div>
+</div>
+{% endblock %}

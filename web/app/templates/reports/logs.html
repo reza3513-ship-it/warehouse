@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}لاگ تراکنش‌ها{% endblock %}
+{% block content %}
+<h3 class="mb-4">📄 لاگ تراکنش‌های کالا</h3>
+<div class="card"><div class="table-responsive">
+<table class="table table-hover table-sm mb-0">
+    <thead><tr>
+        <th>#</th><th>تاریخ</th><th>کالا</th><th>انبار</th><th>عملیات</th>
+        <th>تعداد</th><th>قبل</th><th>بعد</th><th>کاربر</th><th>سند</th><th>توضیح</th>
+    </tr></thead>
+    <tbody>
+    {% for log in logs %}
+    <tr>
+        <td>{{ log.id }}</td>
+        <td><small>{{ log.created_at | fa_dt }}</small></td>
+        <td>{{ log.product.name if log.product else '—' }} <small class="text-muted d-block">{{ log.product.code if log.product else '' }}</small></td>
+        <td>{{ log.warehouse.name if log.warehouse else '—' }}</td>
+        <td>
+            {% if log.action_type == 'entry' %}<span class="badge bg-success">ورود</span>
+            {% elif log.action_type == 'exit' %}<span class="badge bg-danger">خروج</span>
+            {% else %}<span class="badge bg-info text-dark">بازگشت</span>{% endif %}
+        </td>
+        <td>{{ log.quantity }}</td>
+        <td>{{ log.quantity_before }}</td>
+        <td>{{ log.quantity_after }}</td>
+        <td>{{ log.user.full_name if log.user else '—' }}</td>
+        <td><small>{{ log.ticket_number or '—' }}</small></td>
+        <td><small>{{ log.note or '—' }}</small></td>
+    </tr>
+    {% else %}
+    <tr><td colspan="11" class="text-center text-muted py-4">تراکنشی ثبت نشده است</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div></div>
+{% endblock %}

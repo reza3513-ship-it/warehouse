@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}لیست کالاها{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h3 class="mb-0">📦 لیست کالاها</h3>
+    <a href="/products/create" class="btn btn-primary">➕ ثبت کالای جدید</a>
+</div>
+
+<form class="mb-3" method="get">
+    <div class="input-group">
+        <input class="form-control" name="q" value="{{ q }}" placeholder="جست‌وجو بر اساس نام، برند، کد، سریال یا تگ اموال...">
+        <button class="btn btn-outline-secondary">🔍 جست‌وجو</button>
+    </div>
+</form>
+
+<div class="card"><div class="table-responsive">
+<table class="table table-hover align-middle mb-0">
+    <thead><tr>
+        <th>کد کالا</th><th>نام</th><th>برند</th><th>دسته‌بندی</th><th>واحد</th>
+        <th>موجودی کل</th><th>سریال</th><th>وضعیت</th><th>تگ اموال</th><th></th>
+    </tr></thead>
+    <tbody>
+    {% for p in products %}
+    <tr>
+        <td><code>{{ p.code }}</code></td>
+        <td class="fw-semibold">{{ p.name }}</td>
+        <td>{{ p.brand or '—' }}</td>
+        <td>{{ p.category.name if p.category else '—' }}</td>
+        <td>{{ p.unit.name if p.unit else '—' }}</td>
+        <td>
+            <span class="badge {% if p.total_quantity == 0 %}bg-danger{% elif p.total_quantity < 3 %}bg-warning text-dark{% else %}bg-success{% endif %}">
+                {{ p.total_quantity }}
+            </span>
+        </td>
+        <td><small>{{ p.serial_number or '—' }}</small></td>
+        <td>{% if p.is_valuable %}<span class="badge bg-primary">ارزشمند</span>{% else %}<span class="badge bg-secondary">معمولی</span>{% endif %}</td>
+        <td><small>{{ p.asset_tag or '—' }}</small></td>
+        <td class="text-nowrap">
+            <a href="/products/{{ p.id }}/edit" class="btn btn-sm btn-outline-primary">ویرایش</a>
+            <form method="post" action="/products/{{ p.id }}/deactivate" class="d-inline"
+                  onsubmit="return confirm('کالا غیرفعال شود؟');">
+                <button class="btn btn-sm btn-outline-danger">حذف</button>
+            </form>
+        </td>
+    </tr>
+    {% else %}
+    <tr><td colspan="10" class="text-center text-muted py-4">کالایی یافت نشد</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div></div>
+{% endblock %}

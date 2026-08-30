@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}موجودی انبارها{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h3 class="mb-0">🏬 موجودی انبارها</h3>
+    <a href="/excel/export/stock" class="btn btn-outline-success">📥 خروجی اکسل</a>
+</div>
+<div class="card"><div class="table-responsive">
+<table class="table table-hover align-middle mb-0">
+    <thead><tr><th>انبار</th><th>کد کالا</th><th>نام کالا</th><th>برند</th><th>موجودی</th><th>آخرین به‌روزرسانی</th></tr></thead>
+    <tbody>
+    {% for s in rows %}
+    <tr>
+        <td>{{ s.warehouse.name }}</td>
+        <td><code>{{ s.product.code }}</code></td>
+        <td>{{ s.product.name }}</td>
+        <td>{{ s.product.brand or '—' }}</td>
+        <td><span class="badge {% if s.quantity == 0 %}bg-danger{% else %}bg-primary{% endif %}">{{ s.quantity }}</span></td>
+        <td><small>{{ s.updated_at | fa_dt }}</small></td>
+    </tr>
+    {% else %}
+    <tr><td colspan="6" class="text-center text-muted py-4">موجودی‌ای ثبت نشده است</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div></div>
+{% endblock %}

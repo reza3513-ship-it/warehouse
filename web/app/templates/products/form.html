@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% block title %}{{ 'ویرایش کالا' if product else 'ثبت کالای جدید' }}{% endblock %}
+{% block content %}
+<h3 class="mb-4">{{ '✏️ ویرایش کالا' if product else '➕ ثبت کالای جدید' }}</h3>
+
+{% set f = form or {} %}
+<div class="card"><div class="card-body">
+<form method="post" action="{{ ('/products/' ~ product.id) if product else '/products' }}">
+    <div class="row g-3">
+        <div class="col-md-6">
+            <label class="form-label">نام کالا *</label>
+            <input class="form-control" name="name" required
+                   value="{{ product.name if product else f.get('name', '') }}"
+                   {% if locked %}readonly{% endif %}>
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">برند</label>
+            <input class="form-control" name="brand"
+                   value="{{ product.brand if product and product.brand else (f.get('brand', '') or '') }}">
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">دسته‌بندی *</label>
+            <select class="form-select" name="category_id" required {% if locked %}disabled{% endif %}>
+                {% for c in categories %}
+                <option value="{{ c.id }}"
+                    {% if (product and product.category_id == c.id) or (f.get('category_id') == c.id) %}selected{% endif %}>
+                    {{ c.name }} ({{ c.prefix }})
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">واحد شمارش</label>
+            <select class="form-select" name="unit_id">
+                <option value="">—</option>
+                {% for u in units %}
+                <option value="{{ u.id }}"
+                    {% if (product and product.unit_id == u.id) or (f.get('unit_id') == u.id) %}selected{% endif %}>{{ u.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">شماره سریال</label>
+            <input class="form-control" name="serial_number"
+                   value="{{ product.serial_number if product and product.serial_number else (f.get('serial_number', '') or '') }}">
+        </div>
+        <div class="col-md-4 form-check ms-3 mt-4">
+            <input class="form-check-input" type="checkbox" name="is_valuable" id="is_valuable"
+                   {% if (product and product.is_valuable) or f.get('is_valuable') %}checked{% endif %}>
+            <label class="form-check-label" for="is_valuable">💎 کالای ارزشمند (نیازمند تگ اموال)</label>
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">تگ اموال</label>
+            <input class="form-control" name="asset_tag"
+                   value="{{ product.asset_tag if product else (f.get('asset_tag', '') or '') }}">
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">تگ مالی</label>
+            <input class="form-control" name="financial_tag"
+                   value="{{ product.financial_tag if product else (f.get('financial_tag', '') or '') }}">
+        </div>
+
+        {% if not product %}
+        <hr class="my-2">
+        <h6 class="text-muted">موجودی اولیه (اختیاری)</h6>
+        <div class="col-md-4">
+            <label class="form-label">تعداد</label>
+            <input type="number" min="0" class="form-control" name="quantity" value="{{ f.get('quantity', 0) }}">
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">انبار</label>
+            <select class="form-select" name="warehouse_id">
+                <option value="">—</option>
+                {% for w in warehouses %}
+                <option value="{{ w.id }}" {% if f.get('warehouse_id') == w.id %}selected{% endif %}>{{ w.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="col-md-4">
+            <label class="form-label">شماره سند</label>
+            <input class="form-control" name="ticket_number" value="{{ f.get('ticket_number', '') or '' }}">
+        </div>
+        {% endif %}
+    </div>
+
+    {% if locked %}
+    <div class="alert alert-warning mt-3 mb-0">
+        ⚠️ این کالا سابقه ورود/خروج دارد؛ نام، کد و دسته‌بندی آن قابل تغییر نیستند. موجودی را از بخش «ورود/خروج کالا» تغییر دهید.
+    </div>
+    {% endif %}
+
+    <div class="mt-4">
+        <button class="btn btn-primary">💾 ذخیره</button>
+        <a href="/products" class="btn btn-link">انصراف</a>
+    </div>
+</form>
+</div></div>
+{% endblock %}
