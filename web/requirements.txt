@@ -4,6 +4,7 @@ uvicorn[standard]>=0.30
 jinja2>=3.1
 python-multipart>=0.0.9      # برای فرم‌ها (application/x-www-form-urlencoded / multipart)
 itsdangerous>=2.1            # امضای کوکی سشن
+python-dotenv>=1.0           # خواندن تنظیمات از فایل .env
 
 # --- دیتابیس ---
 SQLAlchemy>=2.0
