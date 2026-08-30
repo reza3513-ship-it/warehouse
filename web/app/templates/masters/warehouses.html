@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}انبارها{% endblock %}
+{% block content %}
+<h3 class="mb-4">🏬 انبارها</h3>
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="card"><div class="card-header">انبار جدید</div>
+            <div class="card-body">
+                <form method="post" action="/masters/warehouses" {% if current_user.role != 'admin' %}class="opacity-50"{% endif %}>
+                    <div class="mb-3"><label class="form-label">نام انبار *</label>
+                        <input class="form-control" name="name" required {% if current_user.role != 'admin' %}disabled{% endif %}></div>
+                    <div class="mb-3"><label class="form-label">موقعیت</label>
+                        <input class="form-control" name="location" {% if current_user.role != 'admin' %}disabled{% endif %}></div>
+                    <button class="btn btn-primary" {% if current_user.role != 'admin' %}disabled{% endif %}>ثبت</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-8">
+        <div class="card"><div class="table-responsive">
+        <table class="table table-hover mb-0">
+            <thead><tr><th>نام</th><th>موقعیت</th><th>وضعیت</th><th></th></tr></thead>
+            <tbody>
+            {% for w in warehouses %}
+            <tr>
+                <td>{{ w.name }}</td>
+                <td>{{ w.location or '—' }}</td>
+                <td>{% if w.is_active %}<span class="badge bg-success">فعال</span>{% else %}<span class="badge bg-secondary">غیرفعال</span>{% endif %}</td>
+                <td>
+                    {% if current_user.role == 'admin' %}
+                    <form method="post" action="/masters/warehouses/{{ w.id }}/toggle">
+                        <button class="btn btn-sm btn-outline-secondary">{{ 'غیرفعال کن' if w.is_active else 'فعال کن' }}</button>
+                    </form>
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+        </div></div>
+    </div>
+</div>
+{% endblock %}

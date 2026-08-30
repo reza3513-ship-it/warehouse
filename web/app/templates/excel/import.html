@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}ورود از اکسل{% endblock %}
+{% block content %}
+<h3 class="mb-4">📁 ورود گروهی کالا از فایل اکسل</h3>
+<div class="row g-4">
+    <div class="col-lg-5">
+        <div class="card"><div class="card-header">بارگذاری فایل</div><div class="card-body">
+            <form method="post" action="/excel/import" enctype="multipart/form-data">
+                <div class="mb-3">
+                    <label class="form-label">فایل اکسل (.xlsx)</label>
+                    <input type="file" class="form-control" name="file" accept=".xlsx" required>
+                </div>
+                <button class="btn btn-primary">📤 بارگذاری و ثبت</button>
+            </form>
+            <hr>
+            <a href="/excel/template" class="btn btn-outline-success w-100">📥 دانلود قالب آماده اکسل</a>
+        </div></div>
+    </div>
+    <div class="col-lg-7">
+        <div class="card"><div class="card-header">ساختار ستون‌های فایل</div><div class="card-body">
+            <p class="small text-muted">ردیف اول به‌عنوان عنوان در نظر گرفته می‌شود و نادیده گرفته می‌شود. نام دسته‌بندی و انبار باید دقیقاً مطابق مقادیر ثبت‌شده در سیستم باشد.</p>
+            <ol class="small">
+                <li><b>نام کالا</b> (الزامی)</li>
+                <li>برند</li>
+                <li><b>نام دسته‌بندی</b> (الزامی — مثل: لپ‌تاپ، مانیتور)</li>
+                <li>تعداد (موجودی اولیه)</li>
+                <li><b>نام انبار</b> (اگر تعداد بزرگ‌تر از صفر باشد الزامی)</li>
+                <li>واحد (مثل: عدد، بسته)</li>
+                <li>شماره سریال</li>
+                <li>شماره سند</li>
+            </ol>
+        </div></div>
+    </div>
+</div>
+{% endblock %}
